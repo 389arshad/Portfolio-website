@@ -1,0 +1,86 @@
+.menuBody {
+  width: 350px;
+  background-color: var(--grayBlack);
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+
+.crossIcon {
+  align-self: flex-end;
+  padding: 10px 20px;
+  background-color: var(--orangeColor);
+}
+
+.crossIcon img {
+  width: 34px;
+}
+
+.menuItemsContainer {
+  margin-top: 60px;
+  padding: 0 20px;
+}
+
+.menuItem {
+  margin-bottom: 8px;
+  padding: 8px 0;
+  color: white;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.47);
+  text-decoration: none;
+}
+
+.menuItem img {
+  margin-left: auto;
+  /* width: 18px; */
+}
+
+.socialIconContainer {
+  margin-top: 180px;
+  margin-bottom: 30px;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  column-gap: 6px;
+}
+
+.socialIconContainer img {
+  width: 30px;
+}
+
+.socialIconContainer a:nth-child(2) img {
+  width: 18px;
+}
+
+.active {
+  color: var(--orangeColor);
+  border-bottom: 1px solid var(--orangeColor);
+}
+
+.disable {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+.disableLink img {
+  width: 18px;
+}
+
+.activeLink img {
+  width: 27px;
+}
+
+@media screen and (max-width: 400px) {
+  .menuBody {
+    width: 320px;
+  }
+}
+
+@media screen and (max-width: 360px) {
+  .menuBody {
+    width: 300px;
+  }
+}

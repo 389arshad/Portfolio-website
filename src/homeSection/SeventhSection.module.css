@@ -1,0 +1,466 @@
+.seventhSection {
+  padding: 80px 40px;
+  background-color: white;
+}
+
+.clientTestimonialContainer {
+  display: flex;
+  column-gap: 50px;
+}
+
+.headingContainer h2 {
+  color: var(--orangeForText);
+  font-size: 20px;
+}
+
+.heading {
+  position: relative;
+}
+
+.heading span {
+  position: absolute;
+  left: -4px;
+  top: 2px;
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--orangeColor);
+}
+
+.heading h1 {
+  margin-top: 10px;
+  font-size: 36px;
+  position: relative;
+  z-index: 99;
+}
+
+.testimonialContainer {
+  display: flex;
+  column-gap: 50px;
+}
+
+.horizontalBar {
+  margin: 60px;
+  height: 2px;
+  background-color: #08080870;
+}
+
+.princingPlan {
+  margin-top: 40px;
+}
+
+.princingPlan h2 {
+  color: var(--orangeForText);
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+
+.paragraph {
+  display: flex;
+}
+
+.paragraph p {
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--grayBlack);
+}
+
+.planText {
+  position: relative;
+  z-index: 99;
+}
+
+.planText span {
+  left: -6px;
+  top: 4px;
+  display: inline-block;
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--orangeColor);
+  z-index: -1;
+}
+
+.paragraph button {
+  margin-left: auto;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 18px;
+  background-color: var(--grayBlack);
+  color: white;
+  text-transform: capitalize;
+  display: flex;
+  align-items: center;
+  column-gap: 8px;
+}
+
+.paragraph button img {
+  width: 18px;
+  height: 18px;
+}
+
+.paragraph2 {
+  display: none;
+}
+
+.paragraph2 button {
+  /* display: none; */
+  /* margin-left: auto; */
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 18px;
+  background-color: var(--grayBlack);
+  color: white;
+  text-transform: capitalize;
+  display: flex;
+  align-items: center;
+  column-gap: 8px;
+}
+
+.paragraph2 button img {
+  width: 18px;
+  height: 18px;
+}
+
+.pricingComponentContainer {
+  margin-top: 40px;
+  display: flex;
+  column-gap: 30px;
+}
+
+@media screen and (max-width: 1265px) {
+  .heading span {
+    width: 35px;
+    height: 35px;
+  }
+
+  .heading h1 {
+    font-size: 32px;
+  }
+
+  .horizontalBar {
+    margin: 60px 30px;
+    height: 2px;
+  }
+}
+
+@media screen and (max-width: 1230px) {
+  .headingContainer h2 {
+    font-size: 17px;
+  }
+
+  .heading span {
+    width: 32px;
+    height: 32px;
+    top: 1px;
+  }
+
+  .heading h1 {
+    margin-top: 5px;
+    font-size: 28px;
+  }
+
+  .horizontalBar {
+    margin: 60px 20px;
+    height: 2px;
+  }
+
+  .princingPlan {
+    margin-top: 30px;
+  }
+
+  .princingPlan h2 {
+    font-size: 18px;
+    margin-bottom: 2px;
+  }
+
+  .paragraph {
+    display: flex;
+  }
+
+  .paragraph p {
+    font-size: 32px;
+  }
+
+  .planText span {
+    left: -7px;
+    top: 6px;
+    width: 34px;
+    height: 34px;
+  }
+
+  .pricingComponentContainer {
+    margin-top: 35px;
+    column-gap: 30px;
+  }
+}
+
+@media screen and (max-width: 1168px) {
+  .seventhSection {
+    padding: 60px 40px;
+  }
+
+  .paragraph p {
+    font-size: 30px;
+  }
+
+  .planText span {
+    left: -6px;
+    top: 4px;
+    width: 32px;
+    height: 32px;
+  }
+
+  .paragraph button {
+    font-size: 16px;
+  }
+
+  .paragraph button img {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+@media screen and (max-width: 1080px) {
+  .headingContainer h2 {
+    font-size: 16px;
+  }
+
+  .heading span {
+    width: 32px;
+    height: 32px;
+    top: 1px;
+  }
+
+  .heading h1 {
+    margin-top: 5px;
+    font-size: 26px;
+  }
+
+  .clientTestimonialContainer {
+    column-gap: 35px;
+  }
+
+  .testimonialContainer {
+    column-gap: 35px;
+  }
+
+  .horizontalBar {
+    margin: 50px 20px;
+  }
+
+  .princingPlan {
+    margin-top: 20px;
+  }
+
+  .princingPlan h2 {
+    font-size: 16px;
+    margin-bottom: 2px;
+  }
+
+  .paragraph p {
+    font-size: 26px;
+  }
+
+  .paragraph button {
+    padding: 10px 16px;
+  }
+
+  .planText span {
+    left: -6px;
+    top: 4px;
+    width: 28px;
+    height: 28px;
+  }
+}
+
+@media screen and (max-width: 994px) {
+  .seventhSection {
+    padding: 40px 40px;
+  }
+
+  .pricingComponentContainer {
+    margin-top: 30px;
+    column-gap: 20px;
+  }
+}
+
+@media screen and (max-width: 920px) {
+  .headingContainer h2 {
+    font-size: 14px;
+  }
+
+  .heading span {
+    width: 28px;
+    height: 28px;
+    top: 1px;
+  }
+
+  .heading h1 {
+    margin-top: 5px;
+    font-size: 24px;
+  }
+
+  /* .testimonialContainer {
+    column-gap: 35px;
+  } */
+
+  .horizontalBar {
+    margin: 30px 20px;
+  }
+
+  .princingPlan {
+    margin-top: 20px;
+  }
+
+  .princingPlan h2 {
+    font-size: 16px;
+    margin-bottom: 2px;
+  }
+
+  .paragraph p {
+    font-size: 24px;
+  }
+
+  .paragraph button {
+    padding: 10px 16px;
+  }
+
+  .planText span {
+    left: -6px;
+    top: 4px;
+    width: 28px;
+    height: 28px;
+  }
+}
+
+@media screen and (max-width: 870px) {
+  .seventhSection {
+    padding: 30px;
+  }
+}
+
+@media screen and (max-width: 740px) {
+  .seventhSection {
+    padding: 45px 35px;
+  }
+
+  .clientTestimonialContainer {
+    /* column-gap: 35px; */
+    flex-direction: column;
+    row-gap: 35px;
+  }
+
+  .headingContainer h2 {
+    font-size: 16px;
+  }
+
+  .heading span {
+    width: 32px;
+    height: 32px;
+    top: 1px;
+  }
+
+  .heading h1 {
+    margin-top: 5px;
+    font-size: 28px;
+  }
+
+  .testimonialContainer {
+    /* column-gap: 35px; */
+    flex-direction: column;
+    row-gap: 35px;
+  }
+
+  .pricingComponentContainer {
+    flex-direction: column;
+    margin-top: 30px;
+    row-gap: 30px;
+  }
+}
+
+@media screen and (max-width: 710px) {
+  .paragraph button {
+    display: none;
+  }
+
+  .paragraph2 {
+    display: inline-block;
+  }
+
+  .paragraph2 button {
+    /* display: none; */
+    /* margin-left: auto; */
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-size: 16px;
+  }
+
+  .paragraph2 button img {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+/* @media screen and (max-width: 850px) {
+  .clientTestimonialContainer {
+    column-gap: 25px;
+  }
+
+  .testimonialContainer {
+    column-gap: 25px;
+  }
+} */
+
+@media screen and (max-width: 630px) {
+  .seventhSection {
+    padding: 40px 30px;
+  }
+}
+
+@media screen and (max-width: 460px) {
+  .princingPlan h2 {
+    font-size: 14px;
+    margin-bottom: 2px;
+  }
+
+  .paragraph p {
+    font-size: 21px;
+  }
+
+  .planText span {
+    left: -4px;
+    top: 4px;
+    width: 22px;
+    height: 22px;
+  }
+}
+
+@media screen and (max-width: 410px) {
+  .seventhSection {
+    padding: 30px 25px;
+  }
+
+  .pricingComponentContainer {
+    margin-top: 20px;
+    row-gap: 20px;
+  }
+}
+
+@media screen and (max-width: 410px) {
+  .seventhSection {
+    padding: 30px 15px;
+  }
+
+  .paragraph2 button {
+    padding: 10px 14px;
+    font-size: 14px;
+  }
+
+  .pricingComponentContainer {
+    margin-top: 20px;
+    row-gap: 20px;
+  }
+}

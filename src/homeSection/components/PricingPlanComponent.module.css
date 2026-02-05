@@ -1,0 +1,226 @@
+.pricingContainer {
+  flex: 1;
+  padding: 30px;
+  background-color: #08080813;
+  border-radius: 20px;
+}
+
+.workType {
+  display: flex;
+  align-items: center;
+  color: #08080895;
+}
+
+.workType h2 {
+  font-weight: 300;
+}
+
+.workType h3 {
+  font-size: 24px;
+  margin-left: auto;
+  color: var(--orangeForText);
+}
+
+.hourlyInfoContainer {
+  margin-top: 60px;
+}
+
+.hourlyInfoContainer h3 {
+  font-size: 24px;
+}
+
+.hourlyInfoContainer div {
+  display: flex;
+}
+
+.hourlyInfoContainer div p {
+  font-size: 24px;
+  color: #08080895;
+}
+
+.hourlyInfoContainer img {
+  width: 24px;
+  margin-left: auto;
+}
+
+@media screen and (max-width: 1260px) {
+  .workType h2 {
+    font-size: 22px;
+  }
+
+  .workType h3 {
+    font-size: 22px;
+  }
+
+  .hourlyInfoContainer h3 {
+    font-size: 22px;
+  }
+
+  .hourlyInfoContainer div p {
+    font-size: 22px;
+  }
+
+  .hourlyInfoContainer img {
+    width: 22px;
+  }
+}
+
+@media screen and (max-width: 1230px) {
+  .workType h2 {
+    font-size: 20px;
+  }
+
+  .workType h3 {
+    font-size: 20px;
+  }
+
+  .hourlyInfoContainer h3 {
+    font-size: 20px;
+  }
+
+  .hourlyInfoContainer div p {
+    font-size: 20px;
+  }
+
+  .hourlyInfoContainer img {
+    width: 20px;
+  }
+}
+
+@media screen and (max-width: 1168px) {
+  .pricingContainer {
+    padding: 24px;
+  }
+
+  .workType h2 {
+    font-size: 18px;
+  }
+
+  .workType h3 {
+    font-size: 18px;
+  }
+
+  .hourlyInfoContainer {
+    margin-top: 50px;
+  }
+
+  .hourlyInfoContainer h3 {
+    font-size: 18px;
+  }
+
+  .hourlyInfoContainer div p {
+    font-size: 18px;
+  }
+
+  .hourlyInfoContainer img {
+    width: 20px;
+  }
+}
+
+@media screen and (max-width: 940px) {
+  .pricingContainer {
+    padding: 24px;
+  }
+
+  .workType h2 {
+    font-size: 16px;
+  }
+
+  .workType h3 {
+    font-size: 16px;
+  }
+
+  .hourlyInfoContainer {
+    margin-top: 40px;
+  }
+
+  .hourlyInfoContainer h3 {
+    font-size: 16px;
+  }
+
+  .hourlyInfoContainer div p {
+    font-size: 16px;
+  }
+
+  .hourlyInfoContainer img {
+    width: 20px;
+  }
+}
+
+@media screen and (max-width: 740px) {
+  .pricingContainer {
+    padding: 34px;
+    width: 350px;
+    /* margin: 0 auto; */
+  }
+
+  .workType h2 {
+    font-size: 20px;
+  }
+
+  .workType h3 {
+    font-size: 20px;
+  }
+
+  .hourlyInfoContainer {
+    margin-top: 60px;
+  }
+
+  .hourlyInfoContainer h3 {
+    font-size: 20px;
+  }
+
+  .hourlyInfoContainer div p {
+    font-size: 20px;
+  }
+
+  .hourlyInfoContainer img {
+    width: 20px;
+  }
+}
+
+@media screen and (max-width: 460px) {
+  .pricingContainer {
+    padding: 28px;
+  }
+
+  .workType h2 {
+    font-size: 18px;
+  }
+
+  .workType h3 {
+    font-size: 18px;
+  }
+
+  .hourlyInfoContainer {
+    margin-top: 60px;
+  }
+
+  .hourlyInfoContainer h3 {
+    font-size: 18px;
+  }
+
+  .hourlyInfoContainer div p {
+    font-size: 18px;
+  }
+
+  .hourlyInfoContainer img {
+    width: 20px;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .pricingContainer {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 360px) {
+  .pricingContainer {
+    padding: 20px;
+  }
+
+  .hourlyInfoContainer {
+    margin-top: 50px;
+  }
+}

@@ -1,0 +1,35 @@
+@font-face {
+  font-family: syne;
+  src: url("/font/Syne-VariableFont_wght.ttf");
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --heroSectionBg: #e1ffd9;
+  --orangeColor: #ffb646;
+  --orangeForText: #ff9330;
+  --grayBlack: #080808;
+  --backgroundColor: #ffe9d9;
+}
+
+body {
+  font-family: syne;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+button {
+  font-family: syne;
+}

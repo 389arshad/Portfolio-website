@@ -1,0 +1,87 @@
+.skillDetailsContainer {
+  padding: 20px;
+  margin-top: 12px;
+  background-color: #08080814;
+}
+
+.iconContainer {
+  width: fit-content;
+  padding: 12px;
+  background-color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.iconContainer img {
+  width: 22px;
+}
+
+.skillDetailsContainer h2 {
+  margin-top: 16px;
+}
+
+@media screen and (max-width: 1400px) {
+  .skillDetailsContainer {
+    padding: 16px;
+    margin-top: 12px;
+  }
+
+  .iconContainer {
+    padding: 12px;
+  }
+
+  .iconContainer img {
+    width: 22px;
+  }
+
+  .skillDetailsContainer h2 {
+    margin-top: 12px;
+  }
+}
+
+@media screen and (max-width: 1250px) {
+  .iconContainer {
+    padding: 10px;
+  }
+
+  .iconContainer img {
+    width: 18px;
+  }
+
+  .skillDetailsContainer h2 {
+    margin-top: 12px;
+    font-size: 22px;
+  }
+}
+
+@media screen and (max-width: 1050px) {
+  .iconContainer {
+    padding: 8px;
+  }
+
+  .iconContainer img {
+    width: 16px;
+  }
+
+  .skillDetailsContainer h2 {
+    margin-top: 12px;
+    font-size: 20px;
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .iconContainer {
+    padding: 8px;
+  }
+
+  .iconContainer img {
+    width: 14px;
+  }
+
+  .skillDetailsContainer h2 {
+    margin-top: 12px;
+    font-size: 18px;
+  }
+}

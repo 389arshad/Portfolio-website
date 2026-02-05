@@ -1,0 +1,513 @@
+.sixthSection {
+  background-color: var(--backgroundColor);
+  padding: 80px 40px;
+}
+
+.sixthSection h3 {
+  text-align: center;
+  color: var(--orangeForText);
+}
+
+.sixthSection h1 {
+  text-align: center;
+  margin-top: 6px;
+}
+
+.workText {
+  position: relative;
+  z-index: 99;
+}
+
+.workText span {
+  position: absolute;
+  display: inline-block;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background-color: var(--orangeColor);
+  z-index: -1;
+  bottom: 3px;
+  left: -2px;
+}
+
+.projContainer {
+  /* margin: 0 auto; */
+  display: flex;
+  justify-content: center;
+  column-gap: 30px;
+}
+
+.childOfProjContainer {
+  margin-top: 30px;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px;
+  border-radius: 14px;
+}
+
+.childOfProjContainer img {
+  height: 280px;
+  position: relative;
+  z-index: 99;
+}
+
+.firstChild {
+  background-color: var(--grayBlack);
+  position: relative;
+}
+
+.firstChild::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background-color: rgba(255, 255, 255, 0.148);
+  border-radius: 14px;
+}
+
+.secondChild {
+  background-color: #dc7ce4;
+}
+
+.applicationTypeContainer {
+  display: flex;
+  column-gap: 10px;
+  margin-top: 24px;
+}
+
+.proDescAndicon {
+  margin-top: 16px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.proDescAndicon h2 {
+  font-size: 22px;
+  color: #080808e3;
+}
+
+.link {
+  display: flex;
+  align-self: flex-start;
+  margin-left: auto;
+}
+
+.proDescAndicon img {
+  width: 29px;
+  margin-right: 8px;
+  align-self: flex-start;
+}
+
+.linkToRecentWorkPage {
+  margin-top: 50px;
+  padding: 15px;
+  width: 100%;
+  border-radius: 9px;
+  background-color: var(--grayBlack);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  text-decoration: none;
+}
+
+.linkToRecentWorkPage img {
+  width: 18px;
+  margin-left: 6px;
+}
+
+@media screen and (max-width: 1500px) {
+  .childOfProjContainer {
+    padding: 50px;
+  }
+
+  .childOfProjContainer img {
+    height: 260px;
+  }
+}
+
+@media screen and (max-width: 1390px) {
+  .sixthSection {
+    padding: 60px 50px;
+  }
+
+  .childOfProjContainer img {
+    height: 240px;
+  }
+}
+
+@media screen and (max-width: 1300px) {
+  .childOfProjContainer {
+    padding: 40px;
+  }
+
+  .childOfProjContainer img {
+    height: 230px;
+  }
+}
+
+@media screen and (max-width: 1220px) {
+  .childOfProjContainer {
+    padding: 30px;
+    /* width: fit-content; */
+  }
+
+  .childOfProjContainer img {
+    height: 210px;
+  }
+
+  .proDescAndicon h2 {
+    font-size: 19px;
+  }
+
+  .linkToRecentWorkPage {
+    margin-top: 35px;
+    padding: 12px;
+    border-radius: 9px;
+    font-size: 18px;
+  }
+
+  .linkToRecentWorkPage img {
+    width: 18px;
+    margin-left: 6px;
+  }
+}
+
+@media screen and (max-width: 1180px) {
+  .sixthSection h3 {
+    font-size: 19px;
+  }
+
+  .sixthSection h1 {
+    font-size: 30px;
+    margin-top: 6px;
+  }
+}
+
+@media screen and (max-width: 1100px) {
+  .childOfProjContainer img {
+    height: 190px;
+  }
+
+  .proDescAndicon h2 {
+    font-size: 17px;
+  }
+
+  .linkToRecentWorkPage {
+    margin-top: 35px;
+    padding: 10px;
+    border-radius: 9px;
+    font-size: 16px;
+  }
+}
+
+@media screen and (max-width: 994px) {
+  /* .childOfProjContainer {
+    padding: 30px;
+  } */
+
+  .sixthSection h1 {
+    font-size: 28px;
+  }
+
+  .workText span {
+    width: 32px;
+    height: 32px;
+    bottom: 3px;
+    left: -2px;
+  }
+
+  .childOfProjContainer img {
+    height: 175px;
+  }
+
+  .proDescAndicon h2 {
+    font-size: 17px;
+  }
+
+  .linkToRecentWorkPage {
+    margin-top: 35px;
+    padding: 10px;
+    border-radius: 9px;
+    font-size: 16px;
+  }
+}
+
+@media screen and (max-width: 940px) {
+  .sixthSection {
+    padding: 50px 45px;
+  }
+
+  .childOfProjContainer img {
+    height: 165px;
+  }
+
+  .linkToRecentWorkPage {
+    margin-top: 30px;
+    padding: 8px;
+    border-radius: 9px;
+    font-size: 16px;
+  }
+}
+
+@media screen and (max-width: 870px) {
+  .sixthSection {
+    padding: 40px 40px;
+  }
+
+  .childOfProjContainer {
+    padding: 25px;
+    /* width: fit-content; */
+  }
+
+  .childOfProjContainer img {
+    height: 150px;
+  }
+
+  .linkToRecentWorkPage {
+    margin-top: 25px;
+    font-size: 14px;
+  }
+
+  .linkToRecentWorkPage img {
+    width: 15px;
+    margin-left: 6px;
+  }
+}
+
+@media screen and (max-width: 800px) {
+  .sixthSection h1 {
+    font-size: 26px;
+  }
+
+  .workText span {
+    width: 30px;
+    height: 30px;
+    bottom: 3px;
+    left: -2px;
+  }
+
+  .childOfProjContainer {
+    padding: 20px;
+    /* width: fit-content; */
+  }
+
+  .childOfProjContainer img {
+    height: 130px;
+  }
+
+  .proDescAndicon h2 {
+    font-size: 14px;
+  }
+
+  .proDescAndicon img {
+    width: 25px;
+  }
+}
+
+@media screen and (max-width: 740px) {
+  /* .sixthSection h3 {
+    font-size: 19px;
+  } */
+
+  .sixthSection {
+    padding: 40px 35px;
+  }
+
+  .sixthSection h1 {
+    font-size: 26px;
+    margin-top: 6px;
+  }
+
+  .workText span {
+    width: 30px;
+    height: 30px;
+    z-index: -1;
+    bottom: 3px;
+    left: -2px;
+  }
+
+  .projContainer {
+    /* margin: 0 auto; */
+    /* column-gap: 30px; */
+    flex-direction: column;
+  }
+  .childOfProjContainer {
+    padding: 30px;
+    /* width: fit-content; */
+  }
+
+  .childOfProjContainer img {
+    height: 240px;
+  }
+
+  .proDescAndicon h2 {
+    font-size: 18px;
+  }
+
+  .proDescAndicon img {
+    width: 25px;
+  }
+
+  .linkToRecentWorkPage {
+    padding: 12px;
+    margin-top: 25px;
+    font-size: 17px;
+  }
+
+  .linkToRecentWorkPage img {
+    width: 17px;
+    margin-left: 6px;
+  }
+}
+
+@media screen and (max-width: 630px) {
+  .sixthSection {
+    padding: 40px 25px;
+  }
+
+  .childOfProjContainer img {
+    height: 220px;
+  }
+}
+
+@media screen and (max-width: 560px) {
+  .sixthSection h3 {
+    font-size: 17px;
+  }
+
+  .projFirstContainer {
+    margin-top: 20px;
+  }
+
+  .projFirstContainer:last-child {
+    margin-top: 30px;
+  }
+
+  .childOfProjContainer {
+    margin-top: 0px;
+  }
+
+  .childOfProjContainer img {
+    height: 200px;
+  }
+
+  .applicationTypeContainer {
+    margin-top: 18px;
+  }
+
+  .proDescAndicon {
+    margin-top: 10px;
+  }
+
+  .proDescAndicon h2 {
+    font-size: 16px;
+  }
+
+  .linkToRecentWorkPage {
+    padding: 8px;
+    margin-top: 16px;
+    font-size: 16px;
+  }
+
+  .linkToRecentWorkPage img {
+    width: 15px;
+    margin-left: 6px;
+  }
+}
+
+@media screen and (max-width: 515px) {
+  .sixthSection h1 {
+    font-size: 23px;
+    margin-top: 3px;
+  }
+
+  .workText span {
+    width: 27px;
+    height: 27px;
+    z-index: -1;
+    bottom: 3px;
+    left: -2px;
+  }
+
+  .childOfProjContainer img {
+    height: 180px;
+  }
+}
+
+@media screen and (max-width: 470px) {
+  .childOfProjContainer img {
+    height: 170px;
+  }
+}
+
+@media screen and (max-width: 450px) {
+  .sixthSection {
+    padding: 34px 20px;
+  }
+
+  .childOfProjContainer {
+    padding: 20px;
+    /* width: fit-content; */
+  }
+
+  .childOfProjContainer img {
+    height: 160px;
+  }
+  .applicationTypeContainer {
+    margin-top: 15px;
+  }
+
+  .proDescAndicon {
+    margin-top: 6px;
+  }
+}
+
+@media screen and (max-width: 420px) {
+  .childOfProjContainer img {
+    height: 150px;
+  }
+}
+
+@media screen and (max-width: 410px) {
+  .proDescAndicon h2 {
+    font-size: 15px;
+  }
+}
+
+@media screen and (max-width: 395px) {
+  .childOfProjContainer {
+    padding: 15px;
+    /* width: fit-content; */
+  }
+
+  .childOfProjContainer img {
+    height: 145px;
+  }
+}
+
+@media screen and (max-width: 375px) {
+  .childOfProjContainer img {
+    height: 140px;
+  }
+}
+@media screen and (max-width: 360px) {
+  .childOfProjContainer img {
+    height: 130px;
+  }
+}
+
+@media screen and (max-width: 340px) {
+  .sixthSection {
+    padding: 30px 10px;
+  }
+
+  .childOfProjContainer img {
+    height: 125px;
+  }
+}

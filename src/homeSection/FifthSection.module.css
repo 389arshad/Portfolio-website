@@ -1,0 +1,336 @@
+.fifthSection {
+  padding: 80px 60px;
+  background-color: var(--heroSectionBg);
+  /* filter: brightness(0.93); */
+  display: flex;
+  column-gap: 30px;
+  position: relative;
+  overflow: hidden;
+}
+
+.fifthSection::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.05);
+  z-index: 0; /* behind content */
+  pointer-events: none;
+}
+
+.introDetailsLink {
+  flex: 1.5;
+  z-index: 99;
+}
+
+.introDetailsContainer {
+  flex: 2;
+  z-index: 99;
+}
+
+.introDetailsContainer p {
+  font-size: 18px;
+  color: var(--grayBlack);
+  margin-top: 30px;
+  line-height: 1.6;
+}
+
+.headingContainer {
+  margin-bottom: 30px;
+}
+
+.headingContainer h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+  color: var(--orangeForText);
+}
+
+.headingContainer h1 {
+  font-size: 38px;
+  line-height: 0.95;
+}
+
+.headingAndSpanContainer {
+  position: relative;
+}
+
+.headingAndSpanContainer span {
+  position: absolute;
+  left: -3px;
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--orangeColor);
+  z-index: -10;
+}
+
+.personalDetails {
+  margin-top: 60px;
+}
+
+.personalDetails div {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  margin-bottom: 20px;
+}
+
+.personalDetails div h4 {
+  font-size: 20px;
+  font-weight: 100;
+  color: var(--grayBlack);
+}
+
+.personalDetails div p {
+  margin-top: 0;
+  font-size: 23px;
+  font-weight: 700;
+  color: var(--grayBlack);
+  line-height: 1;
+}
+
+.skillContainer {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 10px;
+  row-gap: 4px;
+}
+
+@media screen and (max-width: 1330px) {
+  .headingContainer {
+    margin-bottom: 20px;
+  }
+
+  .headingContainer h3 {
+    font-size: 19px;
+    margin-bottom: 10px;
+    color: var(--orangeForText);
+  }
+
+  .headingContainer h1 {
+    font-size: 32px;
+    line-height: 0.95;
+  }
+
+  .headingAndSpanContainer span {
+    width: 30px;
+    height: 30px;
+  }
+
+  .introDetailsContainer p {
+    font-size: 17px;
+    margin-top: 20px;
+  }
+
+  .introDetailsContainer h2 {
+    font-size: 22px;
+  }
+
+  .personalDetails {
+    margin-top: 40px;
+  }
+
+  .personalDetails div {
+    margin-bottom: 15px;
+  }
+
+  .personalDetails div h4 {
+    font-size: 20px;
+  }
+
+  .personalDetails div p {
+    font-size: 21px;
+    font-weight: 600;
+  }
+}
+
+@media screen and (max-width: 1180px) {
+  .fifthSection {
+    padding: 65px 55px;
+    column-gap: 50px;
+  }
+
+  .headingContainer {
+    margin-bottom: 20px;
+  }
+
+  .headingContainer h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+
+  .headingContainer h1 {
+    font-size: 26px;
+    line-height: 0.95;
+  }
+
+  .headingAndSpanContainer span {
+    width: 26px;
+    height: 26px;
+  }
+
+  .introDetailsContainer p {
+    font-size: 15px;
+    margin-top: 20px;
+  }
+
+  .introDetailsContainer h2 {
+    font-size: 20px;
+  }
+
+  .personalDetails {
+    margin-top: 40px;
+  }
+
+  .personalDetails div {
+    margin-bottom: 15px;
+  }
+
+  .personalDetails div h4 {
+    font-size: 18px;
+  }
+
+  .personalDetails div p {
+    font-size: 18px;
+    font-weight: 600;
+  }
+}
+
+@media screen and (max-width: 1000px) {
+  .fifthSection {
+    padding: 55px 45px;
+    column-gap: 50px;
+  }
+}
+
+@media screen and (max-width: 940px) {
+  .headingContainer {
+    margin-bottom: 20px;
+  }
+
+  .headingContainer h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+
+  .headingContainer h1 {
+    font-size: 24px;
+    line-height: 0.95;
+  }
+
+  .headingAndSpanContainer span {
+    width: 24px;
+    height: 24px;
+  }
+
+  .introDetailsContainer p {
+    font-size: 14px;
+    margin-top: 20px;
+  }
+
+  .introDetailsContainer h2 {
+    font-size: 18px;
+  }
+
+  .personalDetails {
+    margin-top: 40px;
+  }
+
+  .personalDetails div {
+    margin-bottom: 15px;
+  }
+
+  .personalDetails div h4 {
+    font-size: 16px;
+  }
+
+  .personalDetails div p {
+    font-size: 16px;
+    font-weight: 600;
+  }
+}
+
+@media screen and (max-width: 870px) {
+  .fifthSection {
+    padding: 45px 35px;
+    column-gap: 50px;
+  }
+}
+
+@media screen and (max-width: 740px) {
+  .fifthSection {
+    padding: 45px 35px;
+    /* column-gap: 50px; */
+    flex-direction: column;
+  }
+
+  .headingContainer h3 {
+    font-size: 17px;
+    margin-bottom: 10px;
+  }
+
+  .headingContainer h1 {
+    font-size: 26px;
+    line-height: 0.95;
+  }
+
+  .headingAndSpanContainer span {
+    width: 24px;
+    height: 24px;
+  }
+
+  .forMob {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 10px;
+    justify-items: start;
+  }
+
+  .introDetailsContainer {
+    margin-top: 20px;
+  }
+
+  .personalDetails {
+    margin-top: 30px;
+  }
+}
+
+@media screen and (max-width: 630px) {
+  .fifthSection {
+    padding: 45px 30px;
+  }
+}
+
+@media screen and (max-width: 450px) {
+  .fifthSection {
+    padding: 35px 25px;
+  }
+}
+
+@media screen and (max-width: 410px) {
+  .personalDetails div {
+    grid-template-columns: 130px 1fr;
+    margin-bottom: 10px;
+  }
+}
+
+@media screen and (max-width: 365px) {
+  .fifthSection {
+    padding: 35px 20px;
+  }
+
+  .personalDetails div {
+    grid-template-columns: 115px 1fr;
+    margin-bottom: 10px;
+  }
+}
+
+@media screen and (max-width: 340px) {
+  .fifthSection {
+    padding: 35px 10px;
+  }
+
+  .personalDetails div {
+    grid-template-columns: 110px 1fr;
+  }
+}

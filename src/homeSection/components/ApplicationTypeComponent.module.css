@@ -1,0 +1,55 @@
+.style {
+  text-transform: uppercase;
+  padding: 8px 12px;
+  border: 1.5px solid #0808089a;
+  border-radius: 20px;
+  color: #080808bb;
+  font-weight: 600;
+}
+
+@media screen and (max-width: 1220px) {
+  .style {
+    padding: 6px 9px;
+    font-size: 16px;
+  }
+}
+
+@media screen and (max-width: 940px) {
+  .style {
+    font-size: 14px;
+  }
+}
+
+@media screen and (max-width: 940px) {
+  .style {
+    font-size: 12px;
+  }
+}
+
+@media screen and (max-width: 740px) {
+  .style {
+    padding: 8px 12px;
+    font-size: 16px;
+  }
+}
+
+@media screen and (max-width: 740px) {
+  .style {
+    padding: 8px 10px;
+    font-size: 15px;
+  }
+}
+
+@media screen and (max-width: 560px) {
+  .style {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+}
+
+@media screen and (max-width: 450px) {
+  .style {
+    padding: 6px 10px;
+    font-size: 10px;
+  }
+}

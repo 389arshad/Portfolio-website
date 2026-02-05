@@ -1,0 +1,329 @@
+@font-face {
+  font-family: syne;
+  src: url("/font/Syne-VariableFont_wght.ttf");
+}
+
+.fourthSection {
+  /* background-color: var(--heroSectionBg); */
+  /* padding-right: 80px;
+  padding-bottom: 80px; */
+  padding-left: 100px;
+  /* margin-top: -38px; */
+}
+
+.helloText {
+  color: var(--orangeForText);
+  font-size: 22px;
+}
+
+.introText {
+  font-size: 38px;
+  color: var(--grayBlack);
+  margin-bottom: 15px;
+}
+
+.basedText {
+  font-size: 26px;
+}
+
+.intoDescription {
+  font-size: 20px;
+  margin-top: 15px;
+}
+
+.experienceContainer {
+  margin-top: 25px;
+  display: flex;
+  column-gap: 30px;
+}
+
+.experienceDetails h1 {
+  margin-bottom: 8px;
+}
+
+.experienceDetails h3 {
+  font-weight: 300;
+}
+
+.resumeDowBtn {
+  margin-top: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: syne;
+  padding: 10px 30px;
+  font-size: 18px;
+  background-color: var(--grayBlack);
+  color: white;
+  border-radius: 8px;
+}
+
+.resumeDowBtn img {
+  width: 18px;
+  margin-left: 12px;
+}
+
+@media screen and (max-width: 1480px) {
+  .fourthSection {
+    /* margin-top: -68px; */
+  }
+
+  .helloText {
+    font-size: 20px;
+  }
+
+  .introText {
+    font-size: 34px;
+    color: var(--grayBlack);
+    margin-bottom: 15px;
+  }
+}
+
+@media screen and (max-width: 1430px) {
+  .fourthSection {
+    /* margin-top: -90px; */
+  }
+}
+
+@media screen and (max-width: 1390px) {
+  .fourthSection {
+    padding-left: 75px;
+    /* margin-top: -40px; */
+  }
+
+  .introText {
+    font-size: 30px;
+    color: var(--grayBlack);
+    margin-bottom: 15px;
+  }
+
+  .basedText {
+    font-size: 23px;
+  }
+
+  .intoDescription {
+    font-size: 18px;
+    margin-top: 15px;
+  }
+
+  .experienceDetails h1 {
+    font-size: 26px;
+  }
+
+  .experienceDetails h3 {
+    font-size: 18px;
+    font-weight: 300;
+  }
+}
+
+@media screen and (max-width: 1250px) {
+  .fourthSection {
+    /* margin-top: -90px; */
+  }
+}
+
+@media screen and (max-width: 1180px) {
+  .fourthSection {
+    /* margin-top: -175px; */
+  }
+
+  .helloText {
+    font-size: 18px;
+  }
+
+  .introText {
+    font-size: 26px;
+    color: var(--grayBlack);
+    margin-bottom: 15px;
+  }
+
+  .basedText {
+    font-size: 20px;
+  }
+
+  .intoDescription {
+    font-size: 18px;
+    margin-top: 15px;
+  }
+
+  .experienceDetails h1 {
+    font-size: 24px;
+  }
+
+  .experienceDetails h3 {
+    font-size: 18px;
+    font-weight: 300;
+  }
+
+  .resumeDowBtn {
+    margin-top: 35px;
+    padding: 10px 30px;
+    font-size: 16px;
+    border-radius: 8px;
+  }
+
+  .resumeDowBtn img {
+    width: 16px;
+    margin-left: 12px;
+  }
+}
+
+@media screen and (max-width: 980px) {
+  .fourthSection {
+    padding-left: 55px;
+  }
+  .helloText {
+    font-size: 16px;
+  }
+
+  .introText {
+    font-size: 24px;
+    color: var(--grayBlack);
+    margin-bottom: 15px;
+  }
+
+  .basedText {
+    font-size: 18px;
+  }
+
+  .intoDescription {
+    font-size: 16px;
+    margin-top: 15px;
+  }
+
+  .experienceDetails h1 {
+    font-size: 24px;
+  }
+
+  .experienceDetails h3 {
+    font-size: 16px;
+    font-weight: 300;
+  }
+
+  .resumeDowBtn {
+    margin-top: 35px;
+    padding: 8px 24px;
+    font-size: 16px;
+    border-radius: 8px;
+  }
+
+  .resumeDowBtn img {
+    width: 16px;
+    margin-left: 12px;
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .fourthSection {
+    padding-left: 40px;
+  }
+}
+
+@media screen and (max-width: 730px) {
+  .helloText {
+    font-size: 14px;
+  }
+
+  .introText {
+    font-size: 22px;
+    color: var(--grayBlack);
+    margin-bottom: 15px;
+  }
+
+  .basedText {
+    font-size: 16px;
+  }
+
+  .intoDescription {
+    font-size: 14px;
+    margin-top: 15px;
+  }
+
+  .experienceDetails h1 {
+    font-size: 22px;
+  }
+
+  .experienceDetails h3 {
+    font-size: 16px;
+    font-weight: 300;
+  }
+
+  .resumeDowBtn {
+    margin-top: 35px;
+    padding: 8px 24px;
+    font-size: 16px;
+    border-radius: 8px;
+  }
+
+  .resumeDowBtn img {
+    width: 16px;
+    margin-left: 12px;
+  }
+}
+
+@media screen and (max-width: 630px) {
+  .fourthSection {
+    padding-left: 35px;
+  }
+
+  .helloText {
+    font-size: 14px;
+  }
+
+  .introText {
+    font-size: 19px;
+    margin-bottom: 15px;
+  }
+
+  .basedText {
+    font-size: 16px;
+  }
+
+  .intoDescription {
+    font-size: 14px;
+    margin-top: 15px;
+  }
+}
+
+@media screen and (max-width: 450px) {
+  .fourthSection {
+    padding-left: 25px;
+  }
+
+  .helloText {
+    font-size: 16px;
+  }
+
+  .introText {
+    font-size: 22px;
+    margin-bottom: 15px;
+  }
+
+  .basedText {
+    font-size: 18px;
+  }
+
+  .intoDescription {
+    font-size: 16px;
+    margin-top: 15px;
+  }
+}
+
+@media screen and (max-width: 405px) {
+  .fourthSection {
+    margin-top: 8px;
+  }
+}
+
+@media screen and (max-width: 370px) {
+  .fourthSection {
+    margin-top: 20px;
+  }
+}
+
+@media screen and (max-width: 340px) {
+  .fourthSection {
+    padding-left: 15px;
+    /* margin-top: 20px; */
+  }
+}
