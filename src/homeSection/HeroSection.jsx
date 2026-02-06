@@ -86,9 +86,27 @@ const HeroSection = function ({ aboutRefAtr }) {
 
             <span className={styles.socialMediaInfoHorizontalLine}></span>
             <div className={styles.socialMediaIcons}>
-              <img src="/icons/instagram.png" alt="Instagram icon" />
-              <img src="/icons/linkedin.png" alt="Linkedin icon" />
-              <img src="/icons/github.png" alt="Github icon" />
+              <a
+                href={"https://github.com/389arshad"}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img src="/icons/github.png" alt="Github icon" />
+              </a>
+              <a
+                href={"https://www.linkedin.com/in/arshad-khan-99542b338"}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img src="/icons/linkedin.png" alt="Linkedin icon" />
+              </a>
+              <a
+                href={"https://www.instagram.com/dev_arsh_786/"}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img src="/icons/instagram.png" alt="Instagram icon" />
+              </a>
             </div>
           </div>
         </div>
