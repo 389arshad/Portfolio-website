@@ -18,11 +18,11 @@ body,
 }
 
 :root {
-  --heroSectionBg: /*#d4ffc8*/ #c8f2bd;
+  --heroSectionBg: #e1ffd9;
   --orangeColor: #ffb646;
   --orangeForText: #ff9330;
   --grayBlack: #080808;
-  --backgroundColor:  /*hsl(24, 100%, 92%)*/ #f6d2b8;
+  --backgroundColor:  /*hsl(24, 100%, 92%)*/ #ffe9d9;
 }
 
 body {
