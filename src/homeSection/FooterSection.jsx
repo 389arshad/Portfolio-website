@@ -1,4 +1,5 @@
 import styles from "./FooterSection.module.css";
+import sendEmail from "./fuctions/sendMail";
 function FooterSection() {
   const scrollToTop = () => {
     window.scrollTo({
@@ -37,7 +38,7 @@ function FooterSection() {
             </a>
           </div>
         </div>
-        <div className={styles.contactInfoCard}>
+        <div className={styles.contactInfoCard} onClick={sendEmail}>
           <h1>Looking for Professional Developer</h1>
           <div>
             <h2>devarsh389@gmail.com</h2>
@@ -47,8 +48,10 @@ function FooterSection() {
         <div className={styles.contactInfoCard}>
           <h1>Want personal Consultancy</h1>
           <div>
-            <h2>+919691522234</h2>
-            <img src="/icons/upperRightArrow2.png" alt="upper right arrow" />
+            <a href="tel:+919691522234">
+              <h2>+919691522234</h2>
+              <img src="/icons/upperRightArrow2.png" alt="upper right arrow" />
+            </a>
           </div>
         </div>
       </div>

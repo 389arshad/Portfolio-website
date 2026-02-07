@@ -1,5 +1,6 @@
 import styles from "./HomeSecondSection.module.css";
 import SkillComponent from "./components/SkillComponent";
+import sendEmail from "./fuctions/sendMail";
 function HomeSecondSection() {
   return (
     <div className={styles.secondSectionBody}>
@@ -24,7 +25,7 @@ function HomeSecondSection() {
         />
         <SkillComponent icon={"/icons/database.png"} title="Database Design" />
       </div>
-      <div className={styles.contactContainer}>
+      <div className={styles.contactContainer} onClick={sendEmail}>
         <img src="/icons/upperRightArrow2.png" alt="arrow icon" />
         <h4 className={styles.sayHelloTextt}>Say Hello!</h4>
         <h4 className={styles.emailText}>devarsh389@gmail.com</h4>

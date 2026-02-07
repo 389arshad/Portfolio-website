@@ -3,6 +3,8 @@ import CircularText from "./components/CircularText";
 import styles from "./HeroSection.module.css";
 import NavBar from "./components/NavBar";
 import Menu from "./components/Menu";
+import { NavLink } from "react-router-dom";
+import sendEmail from "./fuctions/sendMail";
 const HeroSection = function ({ aboutRefAtr }) {
   const getRadius = () => {
     const width = window.innerWidth;
@@ -61,7 +63,7 @@ const HeroSection = function ({ aboutRefAtr }) {
           </div>
           <p className={styles.intoDis}>Website Developer | Based in India</p>
           <div className={styles.section1Btn}>
-            <button className={styles.btn1}>
+            <button className={styles.btn1} onClick={sendEmail}>
               Let's Talk{" "}
               <img
                 src="/icons/upperRightArrow2.png"
@@ -69,14 +71,14 @@ const HeroSection = function ({ aboutRefAtr }) {
                 className={styles.btnIcon1}
               />
             </button>
-            <button className={styles.btn2}>
+            <NavLink to={"/recentWork"} className={styles.btn2}>
               My Work{" "}
               <img
                 src="/icons/upperRightArrow.png"
                 alt=""
                 className={styles.btnIcon2}
               />
-            </button>
+            </NavLink>
           </div>
           <div className={styles.socialMediaInfo}>
             <div className={styles.socialMediaFollowerQuan}>

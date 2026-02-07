@@ -47,6 +47,7 @@
   padding: 36px;
   margin-top: 40px;
   border-radius: 10px;
+  cursor: pointer;
 }
 
 .contactContainer img {

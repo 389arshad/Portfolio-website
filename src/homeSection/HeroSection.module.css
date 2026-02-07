@@ -97,6 +97,7 @@
 .btn1 {
   background-color: var(--grayBlack);
   color: white;
+  cursor: pointer;
 }
 
 .section1Btn .btn1 img {
@@ -105,6 +106,15 @@
 }
 
 .btn2 {
+  text-decoration: none;
+  padding: 12px 30px;
+  /* width: 120px; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  font-size: 18px;
+
   background-color: transparent;
   border: 2px solid var(--grayBlack);
   color: var(--grayBlack);
