@@ -115,7 +115,29 @@ const HeroSection = function ({ aboutRefAtr }) {
         <div className={styles.section2}>
           <div className={styles.parentForProfileImgBackground}>
             <div className={styles.profileImgBackground}>
-              <img src="/images/person-7.png" alt="" />
+              <picture>
+                <source
+                  media="(max-width: 975px)"
+                  srcSet="/images/person-7-for-1380.webp"
+                />
+                <source
+                  media="(max-width: 985px)"
+                  srcSet="/images/person-7-1130.webp"
+                />
+                <source
+                  media="(max-width: 1060px)"
+                  srcSet="/images/person-7-1060.webp"
+                />
+                <source
+                  media="(max-width: 1130px)"
+                  srcSet="/images/person-7-1130.webp"
+                />
+                <source
+                  media="(max-width: 1380px)"
+                  srcSet="/images/person-7-for-1380.webp"
+                />
+                <img src="/images/person-7.webp" alt="" />
+              </picture>
             </div>
             <div className={styles.circularInvite}>
               <div className={styles.firstInnerCircule}>
