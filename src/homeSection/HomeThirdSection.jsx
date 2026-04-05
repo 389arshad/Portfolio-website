@@ -6,7 +6,7 @@ function HomeThirdSection() {
       <div className={styles.thirdSectionBody}>
         <div className={styles.thirdSectionSec1st}>
           <div className={styles.imageContainer}>
-            <img src="/images/profilePic.png" alt="" />
+            <img src="/images/profilePic.webp" alt="" />
             <div className={`${styles.comStyle} ${styles.divBack}`}></div>
             <div className={`${styles.comStyle} ${styles.divFront}`}></div>
           </div>

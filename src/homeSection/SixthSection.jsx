@@ -39,7 +39,33 @@ function SixthSection() {
             state={loanProStates}
             className={`${styles.childOfProjContainer} ${styles.firstChild}`}
           >
-            <img src="/images/loanPro.jpg" alt="" />
+            <picture>
+              <source
+                media="(max-width: 940px)"
+                srcSet="/images/loanPro-940.webp"
+              />
+              <source
+                media="(max-width: 994px)"
+                srcSet="/images/loanPro-994.webp"
+              />
+              <source
+                media="(max-width: 940px)"
+                srcSet="/images/loanPro-940.webp"
+              />
+              <source
+                media="(max-width: 994px)"
+                srcSet="/images/loanPro-994.webp"
+              />
+              <source
+                media="(max-width: 940px)"
+                srcSet="/images/loanPro-940.webp"
+              />
+              <source
+                media="(max-width: 994px)"
+                srcSet="/images/loanPro-994.webp"
+              />
+              <img src="/images/loanPro-desktop.webp" alt="" />
+            </picture>
           </NavLink>
           <div className={styles.applicationTypeContainer}>
             <ApplicationTypeComponent type={"Web Application"} />

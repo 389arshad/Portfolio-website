@@ -80,7 +80,7 @@
   column-gap: 10px;
 }
 .section1Btn button {
-  padding: 12px 30px;
+  padding: 8px 24px;
   /* width: 120px; */
   display: flex;
   align-items: center;
@@ -107,7 +107,7 @@
 
 .btn2 {
   text-decoration: none;
-  padding: 12px 30px;
+  padding: 8px 24px;
   /* width: 120px; */
   display: flex;
   align-items: center;
@@ -776,6 +776,9 @@
 }
 
 @media screen and (max-width: 810px) {
+  .heroHeaderSection {
+    padding-left: 35px;
+  }
   .intro h4 {
     font-size: 14px;
   }
@@ -807,6 +810,46 @@
   }
   .intoDis {
     margin-top: 10px;
+  }
+
+  .section1Btn button {
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 15px;
+  }
+
+  /* .section1Btn button img {
+    width: 24px;
+    margin-left: 10px;
+  } */
+
+  .btn1 {
+    background-color: var(--grayBlack);
+    color: white;
+    cursor: pointer;
+  }
+
+  .section1Btn .btn1 img {
+    width: 18px;
+    /* height: 20px; */
+  }
+
+  .btn2 {
+    text-decoration: none;
+    padding: 8px 16px;
+    /* width: 120px; */
+    border-radius: 6px;
+    font-size: 15px;
+  }
+
+  .btnIcon1 {
+    width: 14px;
+    margin-left: 8px;
+  }
+
+  .btnIcon2 {
+    width: 18px;
+    margin-left: 6px;
   }
 
   .section1Btn {

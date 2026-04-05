@@ -23,9 +23,23 @@ function FourthSection() {
           <h3>Jobs done successfully</h3>
         </div>
       </div>
-      <button className={styles.resumeDowBtn}>
-        Download My Resume <img src="/icons/upperRightArrow2.png" alt="" />
-      </button>
+      <div className={styles.resumeRelatedLinkContainer}>
+        <a
+          className={styles.resumeDowBtn}
+          href="/resume/My-Resume.pdf"
+          download="Arshad_Khan_Resume.pdf"
+        >
+          Download My Resume <img src="/icons/upperRightArrow2.png" alt="" />
+        </a>
+        <a
+          className={styles.resumeDowBtn}
+          href="/resume/My-Resume.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          View My Resume <img src="/icons/upperRightArrow2.png" alt="" />
+        </a>
+      </div>
     </div>
   );
 }

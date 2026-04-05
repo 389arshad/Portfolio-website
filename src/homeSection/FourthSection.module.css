@@ -45,7 +45,13 @@
   font-weight: 300;
 }
 
+.resumeRelatedLinkContainer {
+  display: flex;
+  column-gap: 10px;
+}
+
 .resumeDowBtn {
+  max-width: fit-content;
   margin-top: 35px;
   display: flex;
   align-items: center;
@@ -56,6 +62,20 @@
   background-color: var(--grayBlack);
   color: white;
   border-radius: 8px;
+  cursor: pointer;
+  list-style: none;
+  text-decoration: none;
+  transition: all;
+  transition-duration: 0.3s;
+}
+
+/* .resumeRelatedLinkContainer .resumeDowBtn:last-child {
+  background-color: var(--orangeForText);
+  color: var(--grayBlack);
+} */
+
+.resumeDowBtn:hover {
+  transform: translateY(-4px);
 }
 
 .resumeDowBtn img {
@@ -282,6 +302,16 @@
   .intoDescription {
     font-size: 14px;
     margin-top: 15px;
+  }
+}
+
+@media screen and (max-width: 530px) {
+  .resumeRelatedLinkContainer {
+    flex-direction: column;
+  }
+
+  .resumeRelatedLinkContainer .resumeDowBtn:last-child {
+    margin-top: 14px;
   }
 }
 
