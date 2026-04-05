@@ -84,7 +84,7 @@ function RecentWorkSection() {
             to={"/websiteDetails"}
             className={styles.websiteImageContainer}
             state={{
-              image: "/images/loanPro.jpg",
+              image: "/images/loanPro-1500.webp",
               mobileV1: "/images/loanPro_mobileV1.jpeg",
               mobileV2: "/images/loanPro_mobileV2.jpeg",
               name: "LoanPro",
@@ -97,7 +97,7 @@ function RecentWorkSection() {
             }}
           >
             <span title="LoanPro Website">
-              <ImageLoaderComponent src={"/images/loanPro.jpg"} />
+              <ImageLoaderComponent src={"/images/loanPro-1500.webp"} />
               {/* <img src="/images/loanPro.jpg" alt="" /> */}
             </span>
           </NavLink>
